@@ -1,0 +1,14 @@
+{
+  "name": "roket-markets",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Glass-inspired stock dashboard using only free APIs",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
